@@ -9,4 +9,4 @@ UC San Diego
 
 **Blog Posts**
 
-Placeholder
+[Blog Post #1](https://github.com/kelvinzpan/CSE167_Final/wiki/Blog-Post-%231)
