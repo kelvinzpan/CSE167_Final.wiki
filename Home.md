@@ -7,6 +7,8 @@ CSE 167
 Fall 2017  
 UC San Diego
 
+Used this [starter code](https://github.com/HT413/CSE167StarterCode2).
+
 **Blog Posts**
 
 [Blog Post #1](https://github.com/kelvinzpan/CSE167_Final/wiki/Blog-Post-%231)
