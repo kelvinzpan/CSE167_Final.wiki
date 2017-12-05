@@ -4,7 +4,7 @@
 
 **Team Members:** Timothy Bian, Zi Long Pan
 
-**Project Description:** A small game where the player can make rat-like and bird-like pests disappear by firing projectiles at them. They may look like rats and birds, but we don't condone animal violence!
+**Project Description:** A small game where the player can make rat-like and bird-like pests disappear by firing projectiles at them. They may look like rats and birds, but rest assured we don't condone actual animal violence!
 
 **Technical Features:**
 * **Easy:** Toon shading **OR** Sound effects
