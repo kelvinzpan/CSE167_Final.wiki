@@ -1,19 +1,17 @@
 **Date:** 11/29/2017
 
-**Project Name:** TBD
+**Project Name:** Pest Control
 
 **Team Members:** Timothy Bian, Zi Long Pan
 
-**Project Description:** A small game where the player fights an enemy by firing projectiles.
+**Project Description:** A small game where the player can make rats and birds disappear by firing projectiles at them.
 
 **Technical Features:**
-* **Easy:** Toon Shading
-* **Easy:** Particle Effects
-* **Easy:** Glow, bloom, or halo effect
-* **Easy:** Linear fog OR sound effects
-* **Medium:** Collision detection with tight bounding boxes
-* **Medium:** Procedurally generated terrain (not just loading a terrain from a file)
+* **Easy:** Toon shading **OR** Sound effects
+* **Easy:** Particle effects
+* **Medium:** Collision detection with tight bounding boxes **OR** Water effect with waves, reflection and refraction
+* **Medium:** Procedurally generated terrain **OR** Procedurally generated plants with L-systems
 
-**Creative Goals:** Placeholder
+**Creative Efforts:** Most of our efforts will be spent on gamify-ing the project. This includes a first-person camera, firing projectiles, moving NPCs, and respawn mechanics.
 
 **Screenshots:** Placeholder
