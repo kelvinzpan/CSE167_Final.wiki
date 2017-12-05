@@ -14,6 +14,7 @@
 
 **Creative Efforts:** Most of our efforts will be spent on gamify-ing the project. This includes the following:
 * Firing projectiles from a first person camera perspective, with collision
+* Points!
 * Pest death and respawn
 * Pest randomized movement
 * *Potentially* player health and pest attacks
