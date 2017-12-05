@@ -23,5 +23,5 @@
 **Screenshots:**
 * *Importing and cleaning up code from previous projects. Skybox, scene graph, lighting, mouse controls:*
 ![](https://i.imgur.com/AyFx3gD.png)
-* *Toon shading:*
-![Placeholder]()
+* *Toon shading, still in progress:*
+![](https://i.imgur.com/zQfZ1Er.png)
