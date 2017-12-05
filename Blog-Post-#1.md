@@ -4,7 +4,7 @@
 
 **Team Members:** Timothy Bian, Zi Long Pan
 
-**Project Description:** A small game where the player can make rats and birds disappear by firing projectiles at them.
+**Project Description:** A small game where the player can make rat-like and bird-like pests disappear by firing projectiles at them. They may look like rats and birds, but we don't condone animal violence!
 
 **Technical Features:**
 * **Easy:** Toon shading **OR** Sound effects
@@ -12,6 +12,11 @@
 * **Medium:** Collision detection with tight bounding boxes **OR** Water effect with waves, reflection and refraction
 * **Medium:** Procedurally generated terrain **OR** Procedurally generated plants with L-systems
 
-**Creative Efforts:** Most of our efforts will be spent on gamify-ing the project. This includes a first-person camera, firing projectiles, moving NPCs, and respawn mechanics.
+**Creative Efforts:** Most of our efforts will be spent on gamify-ing the project. This includes the following:
+* Firing projectiles from a first person camera perspective, with collision
+* Pest death and respawn
+* Pest randomized movement
+* *Potentially* player health and pest attacks
+* *Potentially* tower defense mechanics
 
 **Screenshots:** Placeholder
