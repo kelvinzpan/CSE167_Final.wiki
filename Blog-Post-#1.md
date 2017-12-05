@@ -21,4 +21,5 @@
 * *Potentially* tower defense mechanics
 
 **Screenshots:**
-* ![Importing and cleaning up code from previous projects](https://i.imgur.com/AyFx3gD.png)
+* *Importing and cleaning up code from previous projects:*
+![](https://i.imgur.com/AyFx3gD.png)
