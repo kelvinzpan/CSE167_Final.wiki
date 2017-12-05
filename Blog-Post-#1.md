@@ -21,5 +21,5 @@
 * *Potentially* tower defense mechanics
 
 **Screenshots:**
-* *Importing and cleaning up code from previous projects:*
+* *Importing and cleaning up code from previous projects. Skybox, scene graph, lighting, mouse controls:*
 ![](https://i.imgur.com/AyFx3gD.png)
