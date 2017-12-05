@@ -26,4 +26,4 @@
 * *Toon shading, still in progress:*
 ![](https://i.imgur.com/RMwRr4y.png)
 * *Toon shading logic applied to skybox:*
-![](https://i.imgur.com/8bhc2Wn.png)
+![](https://i.imgur.com/5X9kxGX.png)
