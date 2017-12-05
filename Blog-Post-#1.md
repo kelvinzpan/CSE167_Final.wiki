@@ -20,4 +20,5 @@
 * *Potentially* player health and pest attacks
 * *Potentially* tower defense mechanics
 
-**Screenshots:** Placeholder
+**Screenshots:**
+* ![Importing and cleaning up code from previous projects](https://imgur.com/a/POgrA)
