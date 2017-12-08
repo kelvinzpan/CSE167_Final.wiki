@@ -7,13 +7,14 @@
 **Project Description:** A small game where the player can make rat-like and bird-like pests disappear by firing projectiles at them. They may look like rats and birds, but rest assured we don't condone actual animal violence!
 
 **Technical Features:**
-* **Easy:** Toon shading **OR** Sound effects
+* **Easy:** Toon shading
 * **Easy:** Particle effects
-* **Medium:** Collision detection with tight bounding boxes **OR** Water effect with waves, reflection and refraction
-* **Medium:** Procedurally generated terrain **OR** Procedurally generated plants with L-systems
+* **Medium:** Water effect with waves, reflection and refraction
+* **Medium:** Procedurally generated terrain
+* *Potential bonus features planned.*
 
 **Creative Efforts:** Most of our efforts will be spent on gamify-ing the project. This includes the following:
-* Firing projectiles from a first person camera perspective, with collision
+* Firing projectiles from a first person camera perspective, with basic collision
 * Points!
 * Pest death and respawn
 * Pest randomized movement
