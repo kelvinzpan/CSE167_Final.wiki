@@ -14,13 +14,21 @@
 * *Potential bonus features planned.*
 
 **Creative Efforts:** Most of our efforts will be spent on gamify-ing the project. This includes the following:
-* Firing projectiles from a first person camera perspective, with basic collision
-* Points!
+* First person camera perspective
+* Projectile firing from the first-person perspective
+* Projectile collisions
 * Pest death and respawn
 * Pest randomized movement
+* *Potentially* Points
 * *Potentially* player health and pest attacks
 * *Potentially* tower defense mechanics
 
 **Screenshots:**
-* *Toon shading, complete (from the last blog post):*
-![](https://i.imgur.com/Kgq9FZw.png)
+* *Toon shading:*
+![](https://i.imgur.com/2oWay7A.jpg)
+* *Particle effects:*
+![](https://i.imgur.com/xAW5BgL.jpg)
+* *Realistic water:*
+![](https://i.imgur.com/yAE1swg.jpg)
+* *Procedurally generated terrain:*
+![](https://i.imgur.com/jZTl4aW.jpg)
