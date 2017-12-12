@@ -28,7 +28,7 @@
 ![](https://i.imgur.com/2oWay7A.jpg)
 * *Particle effects:*
 ![](https://i.imgur.com/xAW5BgL.jpg)
-* *Realistic water:*
+* *Realistic water, does not currently reflect objects (including terrain):*
 ![](https://i.imgur.com/yAE1swg.jpg)
 * *Procedurally generated terrain:*
 ![](https://i.imgur.com/jZTl4aW.jpg)
