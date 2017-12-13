@@ -13,6 +13,7 @@ Used this [starter code](https://github.com/HT413/CSE167StarterCode2).
 Used this [tutorial](http://prideout.net/blog/?p=22) for toon shading.  
 Used this [tutorial](http://www.opengl-tutorial.org/intermediate-tutorials/billboards-particles/particles-instancing/#improving-fillrate) for particle system and instancing.  
 Used this [tutorial](https://www.youtube.com/watch?v=qChQrNWU9Xw) and other videos in the series for procedural terrain generation.
+
 Used this [tutorial](https://www.youtube.com/watch?v=HusvGeEDU_U) and other videos in the series for water reflection/refraction.
 
 **Blog Posts**
