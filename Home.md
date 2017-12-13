@@ -19,5 +19,5 @@ Used this [tutorial](https://www.youtube.com/watch?v=qChQrNWU9Xw) and other vide
 **Blog Posts**
 
 [Blog Post #1](https://github.com/kelvinzpan/CSE167_Final/wiki/Blog-Post-%231)  
-[Blog Post #2](https://github.com/kelvinzpan/CSE167_Final/wiki/Blog-Post-%232)
+[Blog Post #2](https://github.com/kelvinzpan/CSE167_Final/wiki/Blog-Post-%232)  
 [Blog Post #3](https://github.com/kelvinzpan/CSE167_Final/wiki/Blog-Post-%233-Final-Post)
