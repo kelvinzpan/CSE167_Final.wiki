@@ -19,4 +19,4 @@
 * Basic collision detection with bird beams
 * Points
 
-**Video Presentation:** (Link)[] 
+**Video Presentation:** (Link)[https://github.com/kelvinzpan/CSE167_Final/wiki/Blog-Post-%233-%28Final-Post%29/_edit] 
