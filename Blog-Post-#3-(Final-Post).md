@@ -14,9 +14,9 @@
 
 **Creative Efforts:** We spent most of our efforts on gamify-ing the project:
 * First person camera perspective
-* Traversing the procedurally generated terrain
+* Traversing the procedurally generated terrain, with varying speeds
 * Randomized circular movement of birds
 * Basic collision detection with bird beams
 * Points
 
-**Video Presentation:** (Link)[https://github.com/kelvinzpan/CSE167_Final/wiki/Blog-Post-%233-%28Final-Post%29/_edit] 
+**Video Presentation:** [Link](https://github.com/kelvinzpan/CSE167_Final/wiki/Blog-Post-%233-%28Final-Post%29/)
